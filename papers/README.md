@@ -24,7 +24,7 @@ A paper is filed under the field **in which it claims its contribution** (Chapte
 ## Rules for every verdict here
 
 1. **The notice comes first.** The fallibility notice at the top of each verdict is not optional and not a footnote.
-2. **The full worksheet is published**, per Appendix A of the standard: field and translation, claim and evidence sentences, the eight answers with reasons, the three-sentence verdict, the border flag, and the verification log.
+2. **The full worksheet is published**, per Appendix A of the standard: field and translation, claim and evidence sentences, the eight answers with reasons, the three-sentence verdict with the grade's profile tag, the border flag, the final or provisional status, and the verification log.
 3. **The paper's text stays out.** Title, authors, venue, identifiers, and paraphrase only. No PDFs, no extended quotation, no supplementary material belonging to the authors.
 4. **Right of reply.** Authors respond through the [issue template](https://github.com/hajunho/forthepaper/issues/new/choose). Responses are appended verbatim and trigger human re-examination.
 5. **Numbering is global** (`001`, `002`, …) so that a verdict can be cited by number; the folder gives the field.
@@ -34,7 +34,7 @@ A paper is filed under the field **in which it claims its contribution** (Chapte
 
 | No. | Paper | Folder | Grade | Border | Human review | Author response |
 |---|---|---|---|---|---|---|
-| [001](social-sciences/education/001_one_movie_two_perspectives.md) · [한국어](social-sciences/education/001_one_movie_two_perspectives.ko.md) | 김자미·정재림 (2023), 「하나의 영화, 서로 다른 두 시선」, *한국어문교육* 45, 167–190. [DOI](https://doi.org/10.24008/klle.2023..45.006) | `social-sciences/education` | **T6** | T6/T5 | pending | none yet |
+| [001](social-sciences/education/001_one_movie_two_perspectives.md) · [한국어](social-sciences/education/001_one_movie_two_perspectives.ko.md) | 김자미·정재림 (2023), 「하나의 영화, 서로 다른 두 시선」, *한국어문교육* 45, 167–190. [DOI](https://doi.org/10.24008/klle.2023..45.006) | `social-sciences/education` | **T6** [combination · consequence partial] | T6/T5 | pending | none yet |
 
 ## Proposing a verdict
 

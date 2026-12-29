@@ -24,7 +24,7 @@
 ## 여기 있는 모든 판정문의 규칙
 
 1. **고지가 먼저다.** 각 판정문 맨 위의 오류 가능성 고지는 선택 사항이 아니며 각주도 아니다.
-2. **워크시트 전체를 공개한다.** 척도의 부록 A에 따라 분야와 번역, 주장 문장과 근거 문장, 이유가 딸린 여덟 가지 답, 세 문장의 판정, 경계 표시, 검증 기록.
+2. **워크시트 전체를 공개한다.** 척도의 부록 A에 따라 분야와 번역, 주장 문장과 근거 문장, 이유가 딸린 여덟 가지 답, 프로필 꼬리표가 붙은 등급과 세 문장의 판정, 경계 표시, 확정 또는 잠정 여부, 검증 기록.
 3. **논문의 본문은 싣지 않는다.** 제목, 저자, 게재지, 식별자, 그리고 요약 서술만. PDF도, 긴 인용도, 저자에게 속한 보충 자료도 싣지 않는다.
 4. **답변권.** 저자는 [이슈 템플릿](https://github.com/hajunho/forthepaper/issues/new/choose)으로 답변한다. 답변은 원문 그대로 덧붙여지며 사람의 재검토를 촉발한다.
 5. **번호는 전체 통합**(`001`, `002`, …)이다. 판정문을 번호로 인용할 수 있게 하기 위해서이며, 분야는 폴더가 말해 준다.
@@ -34,7 +34,7 @@
 
 | 번호 | 논문 | 폴더 | 등급 | 경계 | 사람 재검토 | 저자 답변 |
 |---|---|---|---|---|---|---|
-| [001](social-sciences/education/001_one_movie_two_perspectives.ko.md) · [English](social-sciences/education/001_one_movie_two_perspectives.md) | 김자미·정재림 (2023), 「하나의 영화, 서로 다른 두 시선」, *한국어문교육* 45, 167–190. [DOI](https://doi.org/10.24008/klle.2023..45.006) | `social-sciences/education` | **T6** | T6/T5 | 대기 중 | 아직 없음 |
+| [001](social-sciences/education/001_one_movie_two_perspectives.ko.md) · [English](social-sciences/education/001_one_movie_two_perspectives.md) | 김자미·정재림 (2023), 「하나의 영화, 서로 다른 두 시선」, *한국어문교육* 45, 167–190. [DOI](https://doi.org/10.24008/klle.2023..45.006) | `social-sciences/education` | **T6** [조합 · 파급 부분] | T6/T5 | 대기 중 | 아직 없음 |
 
 ## 판정 제안하기
 

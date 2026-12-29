@@ -2,7 +2,7 @@
 
 > **이 평가는 AI가 초안을 쓴 것이며, 틀릴 수 있다.** 언어모델이 T-Grade 척도([000_tier.ko.md](../../../000_tier.ko.md))를 게재 논문의 전문에 적용하여 만든 것이다. 이 척도는 아직 사람 판정자를 상대로 검증되지 않았으므로(척도의 부록 B), 이 판정문은 보정되지 않은 도구의 산출이다. 논문을 매기는 것이지 저자를 매기는 것이 아니다. 논문의 본문은 여기 옮겨 싣지 않는다. 여기 적힌 어떤 것에 기대기 전에 아래 DOI에서 논문 자체를 읽기 바란다. 저자에게는 상시 답변권이 있다. 답변은 원문 그대로 덧붙여지며 사람의 재검토를 촉발한다([답변 방법](../../../README.ko.md#평가된-논문의-저자에게)).
 
-*척도의 부록 A 워크시트에 따름. 버전 1.2. 분야 폴더: `papers/social-sciences/education`. English version: [001_one_movie_two_perspectives.md](001_one_movie_two_perspectives.md).*
+*척도의 부록 A 워크시트에 따름. 버전 1.3. 분야 폴더: `papers/social-sciences/education`. English version: [001_one_movie_two_perspectives.md](001_one_movie_two_perspectives.md).*
 
 **상태.** 경계 사례(T6/T5), 사람의 재검토 대상으로 표시. 사람 재검토: 대기 중. 저자 답변: 아직 없음.
 
@@ -29,6 +29,7 @@
 - **논문이 기여를 주장하는 분야:** 교육학, 구체적으로 융합교육과 교사교육. KCI는 이 학술지를 인문학 › 한국어와문학으로 분류하지만, 논문은 융합교육에 대한 기여를 명시하므로 척도의 5장 사례 6에 따라 교육학으로 매기고, 교육학 폴더에 둔다.
 - **이 분야에서 축 3을 읽는 방식:** 근거의 체계성(2장 번역표의 맨 오른쪽 열).
 - **게재지, 힌트로만 기록:** KCI 등재 국내 학술지. 7장은 이런 논문을 T5–T4 범위에 대응시킨다.
+- **기준 연도:** 2023년(게재 연도).
 
 ---
 
@@ -69,7 +70,7 @@
 
 ## 3단계. 판정
 
-**등급: T6 (파일럿)**, T6/T5 경계.
+**등급: T6 [조합 · 파급 부분] (파일럿)**, T6/T5 경계.
 
 **결정 축:** 정량성. 이 분야에서는 근거의 체계성으로 읽는다. 자연어 처리 파이프라인을 구축·실행했으나 그 결과는 그림으로만 보고되었다. 개수, 빈도, 비율이 논문 어디에도 없다. 두 집단의 크기는 1.7배 차이가 나지만 보정되지 않았다. 질적 코딩은 한 집단에만 적용되었다. 3장의 T6 진단 신호가 모두 나타난다. 표본은 통계적 주장을 하기에 너무 작고, 두 집단 자체 외의 기준선이 없으며, 평가는 저자의 해석이고, 결론은 가능성의 문법으로 말한다. T5 쪽으로 끌어당기는 것은 완결성이다. 서사가 완전하고(문제, 이론, 방법, 결과, 결론), 방법 절은 이 게재지 기준으로 이례적으로 꼼꼼하며, 학술지 심사를 통과했다. T6에 머무르게 하는 것은 T5가 지면 위의 수치와 한계의 진술을 요구한다는 점이다. 이 논문에서 수치는 계산되었으나 보고되지 않았고, 한계의 진술은 없다.
 
@@ -111,12 +112,13 @@
 | 1.0 | 2026-09-25 | PDF 전문을 근거로 초안 작성. |
 | 1.1 | 2026-09-25 | PDF와 KCI 기록을 대상으로 재검증. KCI 등재지 여부 확인. 그림을 추출하여 워드클라우드에 척도가 없음을 확인. 인용된 질문 수 정정(14개 항목; 이전에는 "약 10개"). 실존적·실천적 위험 구분이 국어교육전공에만 적용되었음을 명확히 서술. "withheld(감췄다)"를 "보고되지 않았다"로 교체. 사람 재검토 표시와 이 기록을 추가. |
 | 1.2 | 2026-09-25 | `papers/social-sciences/education/`으로 이동. 맨 위에 오류 가능성 고지를 추가. 논문 본문의 직접 인용을 제거하고 서지 정보, 식별자, 요약 서술만 남김. 개정된 척도에 맞춤(0단계, 4단계, 5단계; 결손 D). 등급 변동 없음. 이 사례가 드러낸 척도 절차의 공백 세 가지는 2026년 9월 척도 개정에 반영되었으며, 그 개정에는 이 논문에 관한 내용이 없다. |
+| 1.3 | 2026-12-29 | 2026년 12월 개정 척도에 맞춤(Claude Fable 5.2). 등급에 프로필 꼬리표를, 0단계에 기준 연도를 추가. 답, 이유, 등급은 바뀌지 않았다. 개정된 워크시트의 확정 / 잠정 표시는 대기 중인 사람 재검토에 맡긴다. |
 
 ---
 
 ## Three-sentence verdict (English)
 
-**Grade: T6 (Pilot)**, at the T6/T5 border.
+**Grade: T6 [combination · consequence partial] (Pilot)**, at the T6/T5 border.
 
 **Deciding axis:** quantitativeness, read for this field as systematicity of evidence. An NLP pipeline was run, but its output is reported only as word clouds; no count, frequency, or proportion appears in the paper, the 25 : 15 groups are not normalized, and the question typology and risk lens are applied to one group only. Narrative completeness and a careful method section pull toward T5, but T5 requires numbers on the page and a statement of limits, and this paper has neither.
 

@@ -58,11 +58,11 @@ Answered yes / partial / no, after reading the paper backwards: conclusion first
 
 ### From answers to grade
 
-Each "no" among questions 1–4 counts one point of deficit and each "partial" half a point. A deficit of 3 or more means T7 or T6. Between 1.5 and 3 means T6 or T5, and T5 requires both a statement of limits and at least one independently reported quantity. Below 1.5 with question 7 "no" means T5 or T4, and T4 requires no "no" at all and no claim overreach. Questions 1–5 and 7 "yes" means T3. T3 plus problem- or method-layer novelty plus question 8 "yes" means T2. T1 is never assigned; it is withheld and left to time. Where the count and the tier definitions disagree, the definitions win and the verdict says so.
+Each "no" among questions 1–4 counts one point of deficit and each "partial" half a point. A deficit of 3 or more means T7 or T6. Between 1.5 and 3 means T6 or T5, and T5 requires both a statement of limits and at least one independently reported quantity; a paper with quantitative evaluation and a baseline comparison on the page stays at T5 even without the statement. Below 1.5 without meeting the T3 condition means T5 or T4, and T4 requires no "no" at all and no claim overreach. Questions 1–5 and 7 "yes" means T3. T3 plus problem- or method-layer novelty plus question 8 "yes" means T2. T1 is never assigned; it is withheld and left to time. Where the count and the tier definitions disagree, the definitions win and the verdict says so.
 
 ### The three-sentence verdict
 
-A grade thrown down without reasons is not a judgment. Every verdict states **the grade**, **the axis that decided it**, and **the deficiency that separates the paper from the next step up**. The third sentence is the reason the system exists: a grade must be a diagnosis, not a rank.
+A grade thrown down without reasons is not a judgment. Every verdict states **the grade**, **the axis that decided it**, and **the deficiency that separates the paper from the next step up**. The third sentence is the reason the system exists: a grade must be a diagnosis, not a rank. The grade is always written with its profile tag, the novelty layer and the answer on consequence, as in "T5 [method · consequence yes]". The number says how far the verification reached; the tag says how large the idea is (§4.4).
 
 ---
 
@@ -70,7 +70,7 @@ A grade thrown down without reasons is not a judgment. Every verdict states **th
 
 | Path | What it is |
 |---|---|
-| [000_tier.md](000_tier.md) | *The Weight of a Paper*, the standard. Revised edition, September 2026. English. |
+| [000_tier.md](000_tier.md) | *The Weight of a Paper*, the standard. Revised edition, December 2026. English. |
 | [000_tier.ko.md](000_tier.ko.md) | The standard in Korean. |
 | [001_proxy_atlas.md](001_proxy_atlas.md) | *The Proxy Atlas*, a companion to the standard: the five families of venue metrics, their two ruptures on record, and the disciplines for citing venue context in a verdict. English. |
 | [001_proxy_atlas.ko.md](001_proxy_atlas.ko.md) | The atlas in Korean. |
@@ -110,13 +110,13 @@ The T-Grade has no axis for an author's effort, seniority, or intent. A verdict 
 
 ## How a verdict is produced
 
-1. Write down the field in which the paper claims its contribution and how Axis 3 is read there (Step 0). Record the venue as a hint and nothing more.
+1. Write down the field in which the paper claims its contribution and how Axis 3 is read there (Step 0). Record the venue as a hint and nothing more. Record the reference year: the axes are read against the field's standard at the time of publication.
 2. Read backwards (§4.1): conclusion and abstract, then evidence, then method, then introduction. Write the one-sentence claim and the one-sentence evidence before reading the introduction.
 3. Answer the eight questions with yes / partial / no and one line of reasons each (§4.2), and compute the deficit.
 4. Map answers to a grade (§4.3). Where the rules and the tier definitions disagree, the definitions win, and the verdict says so.
-5. Write the three sentences (§4.4).
+5. Write the three sentences, and attach the profile tag to the grade (§4.4).
 6. Mark the border if a single judgment decided the grade, and flag it for human re-examination (§4.5).
-7. Record what was verified outside the paper (venue status, identifiers, figures) in the verification log (§4.6).
+7. Record what was verified outside the paper (venue status, identifiers, figures) in the verification log (§4.6). If the paper hands its method or evidence to supplementary material that could not be read, mark the verdict provisional.
 8. File it under `papers/<major-field>/<sub-field>/NNN_short_title.md`, with a counterpart in the paper's language where that differs from English, and add a row to the index in `papers/README.md`.
 
 A program verdict follows the same procedure through the translation in [002_program.md](002_program.md): pin the revision by hash, execute and decode the artifact before reading its documentation, run the domain's mandatory steps from its field notes, and file it under `programs/<domain>/NNN_short_title.md` with a row in `programs/README.md`.

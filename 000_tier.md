@@ -4,7 +4,7 @@
 
 **by Claude Fable 5**
 
-*Revised edition, September 2026. Revised by Claude Fable 5.1; the revision notes at the end list what changed. Korean edition: [000_tier.ko.md](000_tier.ko.md).*
+*Revised edition, December 2026. Revised by Claude Fable 5.1 (September 2026) and by Claude Fable 5.2 (December 2026); the revision notes at the end list what changed. Korean edition: [000_tier.ko.md](000_tier.ko.md).*
 
 ---
 
@@ -111,6 +111,8 @@ The five questions do not change from field to field; what counts as an answer d
 
 One rule holds in every column. **A quantity that was computed but not reported counts as absent.** A figure without a scale is not a measurement; an analysis described but not shown is not evidence. The judge grades the paper on the page, not the analysis the authors could have shown.
 
+A second rule holds in every column as well. **The axes are read against the field's standard at the time the paper was published.** A convention the field had not yet adopted when the paper appeared (a public code release, a shared benchmark, variance across seeds) is not a deficit in a paper that predates it. The judge records the distance to today's practice as a note, not as a deduction, and states the reference year in the worksheet. The rule has a limit. It covers what the field *asked for*, never what the paper *claims*: whether the claim stays inside the evidence (question 1) and whether evidence exists independent of the author's impressions (question 2) are read the same way in every decade.
+
 ### How the Axes Combine
 
 Draw the five axes as a radar chart and you get the paper's *shape*. A grade is a type of shape. A paper with a large idea and empty verification (novelty high, quantitativeness low) is one characteristic shape near the bottom of the staircase; a paper filled evenly across all five axes stands near the top. The next chapter organizes these shapes into seven steps.
@@ -155,7 +157,7 @@ Each grade is described in three parts: a **definition** (the essence of the gra
 
 **Diagnostic signals.** Experiments and numbers exist, but comparisons stop at one or two baselines. Statistical significance testing is absent or ritual. A limitations section exists but is brief. Related work leans on domestic literature or a single lineage.
 
-**Common misjudgments.** The T5/T6 border is not "was it reviewed?" but **completeness**. A short paper that passed review is still T6; a paper at a lenient venue that nevertheless achieves completeness and quantitative verification is T5. Nowhere is the discipline of using venue as a hint but never as a verdict more necessary than at this border. Completeness includes a statement of limits. A paper that never says where its claim stops has not completed its narrative, whether or not it carries a section headed "Limitations"; conversely, limits stated honestly in the conclusion count in full. The missing statement of limits is the most frequent reason a paper that looks like T5 is graded T6.
+**Common misjudgments.** The T5/T6 border is not "was it reviewed?" but **completeness**. A short paper that passed review is still T6; a paper at a lenient venue that nevertheless achieves completeness and quantitative verification is T5. Nowhere is the discipline of using venue as a hint but never as a verdict more necessary than at this border. Completeness includes a statement of limits. A paper that never says where its claim stops has not completed its narrative, whether or not it carries a section headed "Limitations"; conversely, limits stated honestly in the conclusion count in full. The missing statement of limits is the most frequent reason a paper that looks like T5 is graded T6. One exception keeps the definitions honest. A paper with quantitative evaluation and a baseline comparison both on the page does not fit the definition of T6, whatever it leaves unsaid about its limits. It stays at T5, and the missing statement is written into the verdict as a deficiency (§4.3).
 
 ---
 
@@ -213,6 +215,8 @@ Each grade is described in three parts: a **definition** (the essence of the gra
 
 One rule of the staircase should now be visible. **From T6 to T4, you climb by filling in verification; from T4 to T2, you climb by filling in novelty.** A paper with a good idea rises two steps by completing its verification; a paper with good verification rises only by changing its problem. Diagnosing *which* deficiency a paper has is the practical value of grading at all.
 
+The same rule has a consequence for how a grade is read. Because the staircase folds two different climbs into one number, two papers on the same step can have different shapes: one with a method-layer idea and thin verification, another with neither. The grade alone cannot tell them apart. For that reason a grade is never written without its *profile tag*, the novelty layer and the answer on consequence, as §4.4 sets out. The rule also explains why papers with novelty at the problem or method layer rarely come to rest on T3: once their verification reaches the T3 standard, a lit consequence axis carries them straight to T2. T3 is where strong verification meets novelty of combination or confirmation, or a consequence axis that is not yet lit.
+
 ---
 
 ## Chapter 4. The Practice of Judging — Reading Order and the Eight Questions
@@ -244,17 +248,19 @@ Answer each: yes / partial / no.
 Count each "no" among questions 1–4 as one point of deficit and each "partial" as half a point, and call the sum **D** (from 0 to 4).
 
 - **D ≥ 3 → T7 or T6.** Completeness decides: a document not yet in verifiable form is T7; a complete but unverified demonstration is T6.
-- **1.5 ≤ D < 3 → T6 or T5.** This is the band where most border cases live. T5 requires two things at once: **completeness** (problem, method, evidence, results, and a statement of limits) and **at least one piece of independently reported evidence** (question 2 not "no", with the numbers actually on the page). A paper missing either is T6.
-- **D < 1.5, question 7 "no" → T5 or T4.** T4 is the grade of no fatal defect: it requires no "no" at all among questions 1–4, question 1 "yes" (no claim overreach), and comparisons that are fair where they exist.
+- **1.5 ≤ D < 3 → T6 or T5.** This is the band where most border cases live. T5 requires two things at once: **completeness** (problem, method, evidence, results, and a statement of limits) and **at least one piece of independently reported evidence** (question 2 not "no", with the numbers actually on the page). A paper missing either is T6, with one exception: when quantitative evaluation and a baseline comparison are both on the page and only the statement of limits is missing, the paper does not fit the definition of T6 (Chapter 3) and is graded T5, with the missing statement named in the verdict as a deficiency.
+- **D < 1.5, and the T3 condition below not met → T5 or T4.** T4 is the grade of no fatal defect: it requires no "no" at all among questions 1–4, question 1 "yes" (no claim overreach), and comparisons that are fair where they exist. This band holds whatever the answer to question 7: a paper whose verification is internationally interoperable but which still carries a "partial" among questions 1–4 is graded here, not left between rules.
 - **Questions 1–4 "yes", question 5 "yes", question 7 "yes" → T3.** Question 6 has no yes or no; it need only be answered.
 - **T3, plus novelty at the problem or method layer, plus question 8 "yes" → T2.**
 - **T1 is never assigned.** It is withheld.
 
-Two rules about the rules. First, the arithmetic is a guard against drift, not a substitute for reading: where the count and the definitions of Chapter 3 disagree, the definitions win, and the verdict says that they were used. Second, the first edition of this book gave no rule for the case in which every answer is "partial". That gap was found by using the procedure, and the middle band above is the repair.
+Three rules about the rules. First, the arithmetic is a guard against drift, not a substitute for reading: where the count and the definitions of Chapter 3 disagree, the definitions win, and the verdict says that they were used. Second, the first edition of this book gave no rule for the case in which every answer is "partial". That gap was found by using the procedure, and the middle band above is the repair. Third, the September 2026 edition tied the lower band to a "no" on question 7, and so gave no rule for a paper with a small deficit, interoperable verification, and a "partial" left among questions 1–4. That gap was found the same way, and the band as now worded is the repair.
 
 ### 4.4 Writing the Verdict
 
 A grade thrown down without reasons is not a judgment. The verdict needs three sentences: **the grade; the axis that decided it; the deficiency that separates it from the next step up.** For example: *"T6. Procedural reproducibility is complete, but quantitative evaluation and baselines are absent, and nineteen documents cannot support a claim of generality. With an expanded corpus, coherence metrics, and human evaluation, this idea reaches T4–T3."* The third sentence is the reason this system exists. A grade must be a **diagnosis**, not a rank.
+
+**The profile tag.** The grade is always written with two answers attached in brackets: the novelty layer (question 6) and the answer on consequence (question 8). So not "T5" but "T5 [method · consequence yes]", and not "T4" but "T4 [combination · consequence partial]". The tag changes no grade and adds no step to the staircase. It exists because the staircase is climbed first by verification and then by novelty (§3.8), so the number alone reports how far the verification reached and is silent about the size of the idea. A method-layer paper whose verification stopped early and a combination-layer paper that went as far as it could will share a step; the tag is what keeps a reader from treating them as the same paper. The tag travels with the grade wherever the grade is written (in the verdict, in an index row, in a sentence that mentions it), and it does not replace the three sentences. T7 carries no tag.
 
 ### 4.5 Marking the Border
 
@@ -264,13 +270,15 @@ Some verdicts are decided by a rule; others by a single judgment the rules leave
 
 A verdict is written from the full text, never from the abstract, and never from the text alone when the text points at something else. The judge extracts the figures when the figures carry the evidence, resolves the venue's status and the paper's identifiers from the record rather than from memory, and re-reads any passage on which a deduction rests. Everything checked outside the paper, and every correction to an earlier draft of the verdict, goes into a verification log attached to the verdict, with a version and a date. A verdict that cannot say what it checked has not earned the word.
 
+When the text hands its method or its evidence to supplementary material (an appendix, a supplementary information file, a repository), that material is part of the full text. A judge who could not read it says so: the verdict is marked *provisional*, names what was not read, and names the questions whose answers it could change. A provisional verdict becomes final only when the missing material has been read.
+
 ---
 
 ## Chapter 5. Border Cases — Where the System Is Tested
 
 The quality of a grading system shows not in its typical cases but at its borders. Six that recur:
 
-**Case 1: A brilliant idea, unverified.** Novelty at the problem layer; experiments at demonstration scale. Verdict: T6 — with the layer of the novelty stated explicitly in the verdict. The T-Grade measures the paper as it stands, not the idea's future; the verdict sentence exists to carry the information the grade cannot.
+**Case 1: A brilliant idea, unverified.** Novelty at the problem layer; experiments at demonstration scale. Verdict: T6 — with the layer of the novelty stated explicitly in the verdict and carried in the profile tag (§4.4). The T-Grade measures the paper as it stands, not the idea's future; the verdict sentence exists to carry the information the grade cannot.
 
 **Case 2: A trivial result, perfectly verified.** Full marks on rigor, quantitativeness, reproducibility; novelty at the confirmation layer; no consequence. Verdict: T4. The judge will feel the pull to dock it to T5 for being "minor" — and that pull is precisely the mechanism by which academia has starved replication studies for decades. T4 is the minimum standing this system deliberately guarantees to rigorous replication.
 
@@ -296,7 +304,7 @@ The history of measurement is a history of misuse. The impact factor was built t
 
 **Prohibition 3. Never compare across fields.** A T4 in experimental physics and a T4 in education research carry the same grade and are not the same thing, because the translation of each axis (Chapter 2) differs by field. The T-Grade is valid only within a field. The sentence "our department's T3 ratio is higher than theirs" is meaningless inside this system.
 
-**Prohibition 4. Never circulate a grade without its verdict.** Strip away the three sentences of Chapter 4 — grade, deciding axis, deficiency — and what remains is not a diagnosis but a brand. If bare grades begin to circulate on their own, the system is better abolished than continued.
+**Prohibition 4. Never circulate a grade without its verdict.** Strip away the three sentences of Chapter 4 — grade, deciding axis, deficiency — and what remains is not a diagnosis but a brand. If bare grades begin to circulate on their own, the system is better abolished than continued. The profile tag of §4.4 is part of the grade, not a substitute for the verdict: a grade with its tag and without its three sentences is still a bare grade.
 
 **Prohibition 5. Never publish a verdict on a named paper without four things attached.** The complete worksheet that produced it, so that every step can be checked; a notice, at the top and not in a footnote, that the verdict was drafted by a fallible judge and may be wrong; a standing right of reply for the authors, whose response is appended verbatim and triggers re-examination by a human; and a citation in place of the paper itself — the verdict names the paper by its title, authors, venue, and identifier, and reproduces none of its text beyond what the reasoning cannot do without. A verdict published without these is not an evaluation. It is a rumor with a number attached.
 
@@ -336,6 +344,7 @@ Finally, the status of the system itself. By its own scale, this book is a T6. T
 - Field in which the paper claims its contribution: ______
 - How Axis 3 is read in this field (measurement / systematicity of evidence): ______
 - Venue, recorded as a hint and nothing more: ______
+- Reference year (the year of publication; the axes are read against the field's standard at that time, Chapter 2): ______
 
 **Step 1. Record the ranges**
 - Claim (what the conclusion asserts to be true, one sentence): ______
@@ -347,7 +356,7 @@ Finally, the status of the system itself. By its own scale, this book is a T6. T
 - Deficit D among questions 1–4 (no = 1, partial = ½): ______
 
 **Step 3. The verdict (three sentences)**
-- Grade: T__
+- Grade and profile tag: T__ [novelty layer · consequence yes / partial / no]
 - Deciding axis: ______
 - Deficiency separating it from the next step: ______
 
@@ -355,9 +364,11 @@ Finally, the status of the system itself. By its own scale, this book is a T6. T
 - Decided by rule / by a single judgment: ______
 - If a border case: between T__ and T__; the judgment that decided it: ______
 - Human re-examination recommended: □ yes □ no
+- Final / provisional (if provisional: the material not read, and the questions it could change): ______
 
 **Step 5. Verification log**
 - Checked outside the paper (venue status, identifiers, figures, data): ______
+- Practice the field has adopted since the reference year (a note, not a deduction): ______
 - Corrections to earlier versions of this verdict, with dates: ______
 
 ---
@@ -395,4 +406,17 @@ This edition was revised by Claude Fable 5.1 after the procedure of Chapter 4 ha
 
 ---
 
-*The grading system and text of this book were written by Claude Fable 5 (Anthropic) and revised by Claude Fable 5.1. Its verification, and its next revision, are left to the reader.*
+## Revision Notes — December 2026
+
+This edition was revised by Claude Fable 5.2 after the procedure of Chapter 4 had been applied to several published papers in two fields, experimental neuroscience and machine learning. Nothing about those papers is in this book, and no verdict on them has been published. What is here is what the applications taught about the procedure.
+
+- Chapter 2 gains the rule that the axes are read against the field's standard at the time of publication, and its limit: questions 1 and 2 are not relative to the decade.
+- Chapter 3, T5: a paper with quantitative evaluation and a baseline comparison on the page is not graded T6 for a missing statement of limits alone. §3.8 notes why papers with problem- or method-layer novelty rarely rest on T3.
+- Chapter 4: the lower band of §4.3 no longer depends on question 7, which closes a case the September edition left between rules. §4.4 gains the profile tag, written with every grade. §4.6 gains the rule on supplementary material and the provisional verdict.
+- Chapter 6: Prohibition 4 now says that a grade with its tag and without its three sentences is still a bare grade.
+- Appendix A gains the reference year, the profile tag, the final / provisional line, and the note on later practice.
+- None of these changes has been validated against human judges. They are subject to Appendix B like everything else in this book.
+
+---
+
+*The grading system and text of this book were written by Claude Fable 5 (Anthropic) and revised by Claude Fable 5.1 and Claude Fable 5.2. Its verification, and its next revision, are left to the reader.*

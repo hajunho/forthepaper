@@ -2,7 +2,7 @@
 
 > **This evaluation was drafted by an AI, and it can be wrong.** It was produced by a language model applying the T-Grade standard ([000_tier.md](../../../000_tier.md)) to the published full text of the paper. The standard has not yet been validated against human judges (Appendix B of the standard), so this verdict is the output of an uncalibrated instrument. It grades the paper, not its authors. The paper's text is not reproduced here; read the paper itself at the DOI below before relying on anything written here. The authors have a standing right of reply: a response is appended verbatim and triggers human re-examination ([how to respond](../../../README.md#for-authors-of-evaluated-papers)).
 
-*Worksheet per Appendix A of the standard. Version 1.2. Field folder: `papers/social-sciences/education`. 한국어 전문: [001_one_movie_two_perspectives.ko.md](001_one_movie_two_perspectives.ko.md).*
+*Worksheet per Appendix A of the standard. Version 1.3. Field folder: `papers/social-sciences/education`. 한국어 전문: [001_one_movie_two_perspectives.ko.md](001_one_movie_two_perspectives.ko.md).*
 
 **Status.** Border case (T6/T5), flagged for human re-examination. Human review: pending. Author response: none yet.
 
@@ -29,6 +29,7 @@ Read backwards, per §4.1 of the standard: conclusion and abstracts first, then 
 - **Field in which the paper claims its contribution:** education research, specifically convergence (융합) education and teacher education. KCI files the journal under Humanities › Korean language and literature, but the paper states its contribution to convergence education, so under Chapter 5, Case 6 of the standard it is graded, and filed, as education research.
 - **How Axis 3 is read here:** systematicity of evidence (Chapter 2, rightmost column of the translation table).
 - **Venue, recorded as a hint only:** KCI-registered domestic journal. Chapter 7 maps such papers to a T5–T4 spread.
+- **Reference year:** 2023, the year of publication.
 
 ---
 
@@ -69,7 +70,7 @@ The descriptive core of the claim, that the two groups emphasized different thin
 
 ## Step 3. The Verdict
 
-**Grade: T6 (Pilot)**, at the T6/T5 border.
+**Grade: T6 [combination · consequence partial] (Pilot)**, at the T6/T5 border.
 
 **Deciding axis:** Quantitativeness, translated for the field as systematicity of evidence. An NLP pipeline was built and run, and its output was reported only as a picture. No count, frequency, or proportion appears anywhere in the paper; the two groups differ in size by a factor of 1.7 without normalization; and the qualitative coding is applied to one group only. Chapter 3's diagnostic signals for T6 are all present: the sample is too small for a statistical claim, there is no baseline beyond the two groups themselves, the evaluation is the authors' interpretation, and the conclusion speaks in the grammar of possibility. What pulls toward T5 is completeness. The narrative is full (problem, theory, method, results, conclusion), the method section is unusually careful for the venue, and the paper passed journal review. What holds it at T6 is that T5 requires evidence with numbers on the page and a statement of limits; here the numbers were computed but not reported, and there is no statement of limits.
 
@@ -111,12 +112,13 @@ None yet. The authors of the paper may respond through the repository's [issue t
 | 1.0 | 2026-09-25 | Initial draft from the full text of the PDF. |
 | 1.1 | 2026-09-25 | Re-verified against the PDF and the KCI record. Confirmed KCI-registered status. Extracted the figures and confirmed the word clouds carry no scale. Corrected the count of quoted questions (fourteen items; previously "about ten"). Clarified that the existential / practical risk lens is applied to the Korean-education group only. Replaced "withheld" with "not reported". Added the human-review flag and this log. |
 | 1.2 | 2026-09-25 | Moved into `papers/social-sciences/education/`. Added the fallibility notice at the top. Removed verbatim quotations from the paper; only citation, identifiers, and paraphrase remain. Aligned with the revised standard (Steps 0, 4, and 5; deficit D). Grade unchanged. Three gaps this case exposed in the standard's procedure were folded into the September 2026 revision of the standard; that revision contains nothing about this paper. |
+| 1.3 | 2026-12-29 | Aligned with the December 2026 revision of the standard (Claude Fable 5.2): added the profile tag to the grade and the reference year to Step 0. No answer, reason, or grade changed. The final / provisional line of the revised worksheet is left for the pending human review. |
 
 ---
 
 ## 판정문 (Korean three-sentence verdict)
 
-**등급: T6 (파일럿), T6/T5 경계.**
+**등급: T6 [조합 · 파급 부분] (파일럿), T6/T5 경계.**
 
 **결정 축:** 정량성(이 분야에서는 근거의 체계성). 자연어 처리 파이프라인을 구축·실행했으나 결과가 워드클라우드 그림으로만 제시되고, 질문 총수·명사 빈도·집단별 비율이 본문 어디에도 없다. 25명 대 15명의 집단 크기 차이가 보정되지 않았고, 사실·가치·문학 질문 분류와 실존적·실천적 위험 구분은 국어교육전공에만 적용되었다. 서사의 완결성과 꼼꼼한 방법 기술은 T5를 향하지만, T5가 요구하는 지면 위의 수치와 한계의 진술이 둘 다 없다.
 
